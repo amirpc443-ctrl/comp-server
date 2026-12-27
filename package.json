@@ -1,0 +1,12 @@
+{
+  "name": "pc-laptop-store",
+  "version": "1.0.0",
+  "description": "PC & LAPTOP full-stack app for GitHub and Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
